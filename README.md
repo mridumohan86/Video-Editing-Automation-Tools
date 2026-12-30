@@ -1,5 +1,4 @@
-# Video-Editing-Automation-Tools
-Open-source automation tools for video editors and content creators to simplify repetitive editing tasks and improve productivity in Adobe Premiere Pro
+
 # Video Editing Automation Tools
 
 An open-source project designed to simplify repetitive
